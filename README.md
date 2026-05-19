@@ -11,6 +11,22 @@
 curl -fsSL https://raw.githubusercontent.com/fafsfafaf/portcheck/master/portcheck.sh | bash -s -- example.com
 ```
 
+## Demo
+
+Recorded with [asciinema](https://asciinema.org/). View it locally:
+
+```bash
+# install asciinema if needed: pip install asciinema
+asciinema play demo.cast
+```
+
+Or upload to asciinema.org for an embeddable badge:
+
+```bash
+asciinema auth      # one-time, opens browser
+asciinema upload demo.cast
+```
+
 ## Why
 
 You want to check what's open on a host. You don't have nmap. You don't have root. You don't want to `apt install` anything. You have bash.

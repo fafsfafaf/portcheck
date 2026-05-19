@@ -1,0 +1,7 @@
+{"version": 2, "width": 80, "height": 24, "timestamp": 1779202725, "idle_time_limit": 1.5, "env": {"SHELL": "/bin/bash", "TERM": "xterm"}, "title": "portcheck — single-file bash tool · github.com/fafsfafaf/portcheck"}
+[0.004878, "o", "\r\n\u001b[1mportcheck v1.0.0\u001b[0m · scanning \u001b[36mscanme.nmap.org\u001b[0m\r\n"]
+[1.015832, "o", "\r\n  \u001b[1mPORT    SERVICE            BANNER\u001b[0m\r\n  \u001b[2m──────  ────────────────  ─────────────────────────────────────\u001b[0m\r\n"]
+[3.027467, "o", "  \u001b[32m22    \u001b[0m  ssh               \u001b[2m—\u001b[0m\r\n"]
+[3.506139, "o", "  \u001b[32m80    \u001b[0m  http              \u001b[2mServer: Apache/2.4.7 (Ubuntu)\u001b[0m\r\n"]
+[3.509894, "o", "  \u001b[32m31337 \u001b[0m  ?                 \u001b[2m—\u001b[0m\r\n"]
+[3.517497, "o", "\r\n  \u001b[2mscanned 4 ports · 3 open · 3s\u001b[0m\r\n\r\n"]
